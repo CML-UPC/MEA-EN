@@ -201,9 +201,8 @@ covered by the MIT licence and remain subject to NI's terms.
 
 If you use MEA-EN in your work, please cite:
 
-> Yao W, Jiang T, Wang S, Li D, Zhai Y, Wang H, Li Y. MEA-EN: a LabVIEW platform for
-> microelectrode-array electrochemical-noise measurement and analysis. *SoftwareX* (2026),
-> in press.
+> > Yao W, Jiang T, Zhai Y, Li D, Li Y. MEA-EN: a LabVIEW platform for microelectrode-array
+> electrochemical-noise measurement and analysis. *SoftwareX* (2026), in press.
 
 ---
 
