@@ -1,0 +1,7 @@
+# LabVIEW user/machine specific files
+*.lvlps
+*.aliases
+*.log
+# build outputs
+build/
+*.exe
