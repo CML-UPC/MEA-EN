@@ -171,7 +171,7 @@
 				<Property Name="Bld_localDestDirType" Type="Str">relativeToCommon</Property>
 				<Property Name="Bld_modifyLibraryFile" Type="Bool">true</Property>
 				<Property Name="Bld_previewCacheID" Type="Str">{3CA5F4CC-FE83-46E1-B586-48396C93A6C7}</Property>
-				<Property Name="Bld_version.build" Type="Int">13</Property>
+				<Property Name="Bld_version.build" Type="Int">124</Property>
 				<Property Name="Bld_version.major" Type="Int">1</Property>
 				<Property Name="Destination[0].destName" Type="Str">MEA-EN Acquire.exe</Property>
 				<Property Name="Destination[0].path" Type="Path">../builds/NI_AB_PROJECTNAME/MEA-EN Acquire/MEA-EN Acquire.exe</Property>
@@ -180,46 +180,46 @@
 				<Property Name="Destination[1].destName" Type="Str">支持目录</Property>
 				<Property Name="Destination[1].path" Type="Path">../builds/NI_AB_PROJECTNAME/MEA-EN Acquire/data</Property>
 				<Property Name="DestinationCount" Type="Int">2</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[0]" Type="Str">{6684B13D-903C-4512-97B1-AACBA737E2B5}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[1]" Type="Str">{DE429E78-2265-4864-93EA-83CEE8CF9CF6}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[10]" Type="Str">{2A4059D9-FB0C-492E-BE22-1821CA106B2D}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[11]" Type="Str">{3BF9AEAC-ED50-42DB-B958-27E657C9B86D}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[12]" Type="Str">{2A384B66-7FA0-413D-85D4-47B767EA13BF}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[13]" Type="Str">{9D26DCF5-9D5A-4B0E-9A43-01B3C97063CC}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[14]" Type="Str">{823B0C8F-7683-4825-B9AB-5E2A63280763}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[15]" Type="Str">{66753F74-A734-4C0D-B070-8E7EB7220555}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[16]" Type="Str">{10891B86-D4F9-4B00-83F5-FEDC03197D8A}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[2]" Type="Str">{EAD0D036-C13B-48DE-A3B6-EF8BAB32BE9F}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[3]" Type="Str">{BD25CB4C-7CA9-4F1E-8FDA-7760C8B73A1F}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[4]" Type="Str">{06EFE2BC-580D-4170-B749-EB4E8C1FD2D0}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[5]" Type="Str">{6AF8A072-A4FE-4832-9C88-6170A5F58188}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[6]" Type="Str">{04B41112-3438-42E3-9D15-45F191A6B2FE}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[7]" Type="Str">{6FB0886C-19D3-45FB-8DF5-5DDE01E84C47}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[8]" Type="Str">{05C996FD-8991-4D87-9697-A20AEFCF1B8A}</Property>
-				<Property Name="Exe_actXinfo_enumCLSID[9]" Type="Str">{332E7BC8-D8B9-497A-9917-C4009A1FCCDD}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[0]" Type="Str">{37AACC18-2CA7-4DEF-A4C2-11C0CFC28413}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[1]" Type="Str">{E6D15777-FD20-4C87-A780-18FC96C17E08}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[10]" Type="Str">{B2A2B72F-D76E-4E98-8241-8D789EBBDDB3}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[11]" Type="Str">{0EED382C-A799-436A-BF1F-09B39F3A14CC}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[12]" Type="Str">{13C2FEF5-B092-4560-9DB9-0542257304E6}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[13]" Type="Str">{2D12CB47-736E-4EF6-A176-E49ED1A1566A}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[14]" Type="Str">{CFE70979-AA61-4F68-A507-6FC5E61DFFFE}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[15]" Type="Str">{C1A42D04-A7E3-4622-AB27-8660316D14EE}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[16]" Type="Str">{C73EBCCE-5710-4072-9503-F15A9B472236}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[2]" Type="Str">{5899490F-8A60-4385-B65C-D146BEEE09F2}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[3]" Type="Str">{AFC649E8-6131-4149-9A41-FDB0587016B1}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[4]" Type="Str">{73DDF8C0-60E1-42CC-8860-A30A8DA6B5F2}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[5]" Type="Str">{56B4518D-414A-4031-8262-958BCC2137C0}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[6]" Type="Str">{ABD42A11-FB79-4CA5-A041-2F00279562E1}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[7]" Type="Str">{C7377BE8-314D-43F8-B2ED-DF0EBB33DA15}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[8]" Type="Str">{FC3BF4F0-3622-423E-AB0D-CD7BA9E4779B}</Property>
+				<Property Name="Exe_actXinfo_enumCLSID[9]" Type="Str">{65414BAC-46BE-414E-A7D7-D2E8919B327D}</Property>
 				<Property Name="Exe_actXinfo_enumCLSIDsCount" Type="Int">17</Property>
 				<Property Name="Exe_actXinfo_majorVersion" Type="Int">5</Property>
 				<Property Name="Exe_actXinfo_minorVersion" Type="Int">5</Property>
-				<Property Name="Exe_actXinfo_objCLSID[0]" Type="Str">{2F47A1E0-B860-43EB-8859-DB020594E2DA}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[1]" Type="Str">{52DC00BA-D7AD-424E-8595-1092C2AB007D}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[10]" Type="Str">{1AC1805C-1F5B-47BB-998A-09B4D7594A93}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[11]" Type="Str">{06A3D05A-9F3E-4E91-81F5-D5A0713CA7FD}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[12]" Type="Str">{19E85D1B-9C75-4444-9AC7-818F3612CAC5}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[13]" Type="Str">{11995EEE-A332-4AEB-8AAC-AEC2988A9F9C}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[2]" Type="Str">{76D182BE-85CA-4C7A-9D74-62219B6A91A8}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[3]" Type="Str">{7C67C263-40AE-43C7-94E1-0EAE40D71450}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[4]" Type="Str">{3EADDF72-4089-4FA3-9AAB-A1B583E3E2A5}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[5]" Type="Str">{A92FCFCC-D5D1-4619-9D2C-BE89E330ADD4}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[6]" Type="Str">{BC2A729A-50A8-4AC4-B03A-5B819F620115}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[7]" Type="Str">{7CF2E97B-7E15-47BB-997F-5C25423E69E7}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[8]" Type="Str">{6E07ACAB-F32A-47E3-903F-87DD436933DB}</Property>
-				<Property Name="Exe_actXinfo_objCLSID[9]" Type="Str">{3E9D4C2D-5C26-41CE-8F2B-C5C380D8D66C}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[0]" Type="Str">{B46742DA-4CAA-469C-BBB9-0271BF7238E5}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[1]" Type="Str">{5104CB0E-C108-47CD-9A57-37D72A081B93}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[10]" Type="Str">{434FF147-3C7D-4600-B302-69F7DE8EBD48}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[11]" Type="Str">{6B690CD5-193E-4744-A791-D37D0113E4AF}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[12]" Type="Str">{8EB40F71-9CB7-4EEE-B9EE-8896F26F580C}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[13]" Type="Str">{E793A159-9C5D-4B40-801C-18F5B8723358}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[2]" Type="Str">{7817BAC1-9CBA-4AE2-9807-5FF51917E7B6}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[3]" Type="Str">{A60399E4-5103-45C8-87AE-54376574284E}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[4]" Type="Str">{CE90CB35-3B71-4829-AAF5-3A9B1304723A}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[5]" Type="Str">{2ED16992-970B-4335-A29E-C282DE40BCAC}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[6]" Type="Str">{E2AD7D83-F06C-402A-99C2-E5D7680021FD}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[7]" Type="Str">{D150470F-236C-4CFE-BA0B-7C3140A0D7E6}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[8]" Type="Str">{8C14813D-9CB1-4CFF-8314-B253A5748BA6}</Property>
+				<Property Name="Exe_actXinfo_objCLSID[9]" Type="Str">{D8B12DC0-4A43-459D-9997-C95EF1321D72}</Property>
 				<Property Name="Exe_actXinfo_objCLSIDsCount" Type="Int">14</Property>
 				<Property Name="Exe_actXinfo_progIDPrefix" Type="Str">MEAENAcquire</Property>
 				<Property Name="Exe_actXServerName" Type="Str">MEAENAcquire</Property>
 				<Property Name="Exe_actXServerNameGUID" Type="Str">{B184BA4F-ED57-404A-990A-5CC42F2E843E}</Property>
 				<Property Name="Exe_iconItemID" Type="Ref">/我的电脑/test_icon.ico</Property>
-				<Property Name="Source[0].itemID" Type="Str">{782347D5-D227-4D9D-9102-0CC3D37A2EE3}</Property>
+				<Property Name="Source[0].itemID" Type="Str">{C5774E2F-EA5E-4429-9F06-5295774A814F}</Property>
 				<Property Name="Source[0].type" Type="Str">Container</Property>
 				<Property Name="Source[1].destinationIndex" Type="Int">0</Property>
 				<Property Name="Source[1].itemID" Type="Ref">/我的电脑/MEA-EN Acquire.vi</Property>
