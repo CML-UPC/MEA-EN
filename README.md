@@ -24,6 +24,8 @@ MEA-EN/
 ├── MEA-EN Analyze.vi             main program, analysis
 ├── EN-*.vi, MEA-*.vi             subVIs
 ├── docs/                         user manuals (PDF)
+├── samples/                      records and results for Figs. 4–6
+├── tools/python/                 reference calculations and examples
 └── .gitignore
 ```
 
@@ -92,13 +94,18 @@ installation is required for the program as distributed.
 ### 4.1 MEA-EN Analyze (no hardware needed)
 
 1. Start `MEA-EN Analyze.exe`.
-2. On the **Time domain** tab, click **Load** and select the folder that contains the
-   noise records (for a first test use `samples/electrode22_12h/`, which ships with the
-   program).
-3. Select the records of interest and click **Current analysis** or **Potential analysis**.
-4. Compare the values written by the program with `samples/expected_results.xlsx`
-   (sigmaI, sigmaV, Rn, PSD slope, D1–D8).
-5. Results are written to:
+2. Use the [sample files](samples/README.txt) and workbook from the same repository
+   revision. Older release archives may contain different examples.
+3. On **Time domain**, click **Load** and select `samples/electrode22_12h/`.
+   Select the records and click **Current analysis** or **Potential analysis**.
+   Compare the results with the **TimeDomain** sheet of [expected_results.xlsx](samples/expected_results.xlsx).
+4. For Fig. 5(b), display the spectra of the pair ending at 17:06:45 on 10 May 2022.
+   Right-click the graph and select **Copy data** to export the spectrum. Use the
+   [Python example](tools/python/README.md) to reproduce the external slope fits.
+5. For Fig. 6, run wavelet analysis on the five current records in
+   `samples/electrode2_EDP/` and compare with the **EDP** sheet.
+
+The default output folder for time-domain and wavelet results is:
 
 ```
 C:\Data\EN Analysis Results\<analysis type>\
@@ -108,8 +115,8 @@ C:\Data\EN Analysis Results\<analysis type>\
 
 1. Configure the resource names of the DMMs and the matrix switch in NI MAX.
 2. Start `MEA-EN Acquire.exe`.
-3. Set the array size, the potential/current ranges and resolutions, the number of
-   samples and repetitions per record and the output folder.
+3. Set the array size, the current and potential settings, and the output folder.
+   Each EN record contains 1024 samples per channel at 2 Hz.
 4. Click **Start**; the first cycle performs the array measurement, elects the main anode
    and then records the noise (about 30 min per cycle).
 5. Click **Stop** to finish the current record and stop before the next cycle; click
@@ -144,7 +151,7 @@ Analyze without modification, provided the column layout is the same.
 |---|---|
 | Detrending | fifth-order polynomial fitted over the whole record and subtracted |
 | Time domain | standard deviation of current and potential, `Rn = σV / σI` |
-| Frequency domain | FFT with a Hann window, PSD in dB, slope fitted by least squares over a user-selected band |
+| Frequency domain | FFT with a Hann window and PSD display in dB. Export spectra manually for external fitting. |
 | Wavelet | db4, eight levels, relative energy of each detail band |
 
 The relative wavelet energy of band *j* is the energy of the detail coefficients of that
@@ -152,9 +159,8 @@ band divided by the total coefficient energy of the decomposition, so the eight 
 to less than one; the remainder lies in the approximation band. The two coarsest bands
 (D7 and D8) contain only 14 and 10 coefficients and should not be over-interpreted.
 
-A Python reference implementation of the detrending and of the relative-energy computation
-is provided in `tools/python/`, so that the numerical results can be reproduced without a
-LabVIEW installation.
+The [Python reference script](tools/python/README.md) calculates time-domain statistics,
+PSD slopes and wavelet energies without LabVIEW. Slope fitting is external to MEA-EN Analyze.
 
 ---
 
