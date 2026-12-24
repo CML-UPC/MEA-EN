@@ -6,16 +6,17 @@ Only the detrended records ("real data") are needed by the analyzer.
 
 electrode22_12h/
     Electrode 22 of the 24-electrode array, one record per hour during the first
-    12 h of the 36-h exposure (the data of Fig. 5). Two files per record:
+    12 h of the 36-h exposure (electrode 22, the electrode analysed in Fig. 5). Two files per record:
         <record>-current-EN real data.xls     detrended current   (A)
         <record>-voltage-EN real data.xls     detrended potential (V)
 
 electrode2_EDP/
-    Electrode 2, the five current records used for the wavelet example (Fig. 6),
-    hourly between 21 and 25 h.
+    Electrode 2, five paired current and potential records (hours 21 to 25).
+    Figure 6 uses the five current traces for wavelet analysis.
 
 array_scan/
-    Array measurement of the 24 electrodes in one scanning cycle (Fig. 4).
+    Array measurement of the 24 electrodes in the first scanning cycle (0 h)
+    of the 36-h exposure, recorded on 10 May 2022 (Fig. 4).
 
 expected_results.xlsx
     Values written by MEA-EN Analyze v1.0.0 for these files:
