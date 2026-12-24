@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Reference implementation of the MEA-EN Analyze post-processing.
 
-Reproduces, without LabVIEW, the three steps that the article describes:
+Computes the article examples without LabVIEW. PSD fitting is performed
+by this script, outside MEA-EN Analyze:
 
   * optional detrending of a raw record by subtracting a polynomial
     (not applied by default: the "real data" records are already detrended);
@@ -25,6 +26,7 @@ Usage
                           or two columns (time, signal); an .xls extension is
                           used by the instrument but the content is plain text
 
+    --potential FILE      paired voltage record for sigma_V, Rn and the voltage PSD fit
     --column N            column to read when the file has several (default 0)
     --order N             polynomial order for detrending; 0 disables it
                           (default 0: the "real data" records written by
@@ -38,12 +40,7 @@ Requires: numpy, PyWavelets  (pip install numpy PyWavelets)
 
 Example
 -------
-    python edp_reference.py "electrode2-2022.05.11-12-24-36-current-EN real data.xls"
-
-    sigma  = 1.2345e-07
-    PSD slope = -43.15 dB/decade (46 bins, R2 = 0.777)
-    D1 .. D8 = 0.3084 0.0288 0.0142 0.0241 0.0402 0.0419 0.0114 0.0279
-    sum(D1..D8) = 0.4970
+    See README.md in this directory for commands and verified outputs.
 """
 
 import argparse
@@ -94,6 +91,8 @@ def psd_slope(x, fs=2.0, band=(0.01, 0.1)):
     spectrum = np.fft.rfft(x * w)
     freq = np.fft.rfftfreq(x.size, 1.0 / fs)
     power = (np.abs(spectrum) ** 2) / (fs * np.sum(w ** 2)) * 2.0
+    if x.size % 2 == 0:
+        power[-1] *= 0.5  # The Nyquist bin has no negative-frequency partner.
     keep = freq > 0
     freq, power = freq[keep], power[keep]
     power_db = 10.0 * np.log10(np.maximum(power, np.finfo(float).tiny))
@@ -134,7 +133,7 @@ def main(argv=None):
     ap.add_argument("--band", type=float, nargs=2, default=(0.01, 0.1))
     ap.add_argument("--wavelet", default="db4")
     ap.add_argument("--levels", type=int, default=8)
-    ap.add_argument("--potential", help="second record, for Rn only")
+    ap.add_argument("--potential", help="paired voltage record for sigma_V, Rn and the voltage PSD fit")
     args = ap.parse_args(argv)
 
     current = read_record(args.record, args.column)
@@ -154,6 +153,10 @@ def main(argv=None):
 
     slope, bins, r2 = psd_slope(current, args.fs, tuple(args.band))
     print(f"PSD slope = {slope:.2f} dB/decade ({bins} bins, R2 = {r2:.3f})")
+
+    if potential is not None:
+        slope, bins, r2 = psd_slope(potential, args.fs, tuple(args.band))
+        print(f"Potential PSD slope = {slope:.2f} dB/decade ({bins} bins, R2 = {r2:.3f})")
 
     try:
         energies, counts = edp(current, args.wavelet, args.levels)
